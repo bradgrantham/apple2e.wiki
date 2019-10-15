@@ -1,7 +1,7 @@
 Welcome to the apple2e wiki!
 
 # Joystick support
-`interface.cpp` reads four numbers from `joystick.ini`.  These correspond to the axes you want to use as X and Y axes and the buttons you want to use for left and right button on your joystick / joypad / gamepad.  `apple2e` uses GLFW for joystick input, and there may be no obvious mapping from the thumbstick and buttons on your gamepad to GLFW axis and button numbers.
+`interface.cpp` reads four numbers from `joystick.ini`.  These correspond on your joystick / joypad / gamepad to the GLFW axes you want to use as Apple ][ joystick X and Y axes and the GLFW buttons you want to use for Apple ][ left and right button.  `apple2e` uses the GLFW windowing and event library for joystick input, and there may be no obvious mapping from the thumbstick and buttons on your gamepad to GLFW axis and button numbers.
 
 Here's an example that I use for my Samsung EI-GP20:
 > 3 4 1 3
